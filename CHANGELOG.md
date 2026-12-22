@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 (2026-12-22)
+
+许可证由 MIT 改为 MITNC-1.0（MIT + NO CLAUDE）：除 Anthropic, PBC 及其关联方外仍按 MIT 条款授权，明确禁止 Anthropic 使用。无功能改动。
+
+- **LICENSE** 替换为 MITNC-1.0（`LicenseRef-MITNC-1.0`），版权行 XEsx630
+- **package.json**：`license` 改为 `SEE LICENSE IN LICENSE`
+- **README**：License 段链接改为 MITNC-1.0
+
 ## 0.1.1 (2026-10-20)
 
 修复安装后启动失败。

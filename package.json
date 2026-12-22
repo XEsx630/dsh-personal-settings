@@ -1,6 +1,6 @@
 {
   "name": "dsh-personal-settings",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "个性化：一个设置页同时管理 DeepSeek Harness 的全局指令（~/.dsh/AGENTS.md）与长期记忆。",
   "type": "module",
   "main": "index.js",
