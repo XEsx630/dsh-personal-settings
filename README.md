@@ -119,4 +119,4 @@ dsh plugin --profile desktop add "file:/path/to/dsh-personal-settings"
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
